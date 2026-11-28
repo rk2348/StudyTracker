@@ -1,0 +1,23 @@
+﻿# --- auto-generated ---
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+__pycache__/
+venv/
+.venv/
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+MemoryCaptures/
+*.csproj
+*.sln
+*.blend1
+*.blend2
+.vs/
